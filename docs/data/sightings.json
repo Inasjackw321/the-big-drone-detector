@@ -1,65 +1,10 @@
 {
-  "sightings": [
-    {
-      "id": "lpr1_treugolnik/310445:Ростовская область",
-      "location": "Ростовская область",
-      "locationRu": "Ростовская область",
-      "region": "Ростовская область",
-      "lat": 47.7,
-      "lon": 41,
-      "geocodeSource": "gazetteer",
-      "geocodePrecision": "point",
-      "matchedName": "Rostov Oblast",
-      "threatType": "drone",
-      "count": null,
-      "heading": null,
-      "destination": null,
-      "destinationLat": null,
-      "destinationLon": null,
-      "bearing": null,
-      "status": "all_clear",
-      "confidence": 0.55,
-      "postId": 310445,
-      "postLink": "https://t.me/lpr1_treugolnik/310445",
-      "postText": "Ростовская область\nОтбой опасности по БПЛА",
-      "postDate": "2026-11-30T03:32:50+00:00",
-      "summary": "Drone activity (all_clear) at Ростовская область",
-      "timestamp": "2026-11-30T03:32:50+00:00",
-      "channel": "lpr1_treugolnik"
-    },
-    {
-      "id": "lpr1_treugolnik/310446:Краснодарский край",
-      "location": "Краснодарский край",
-      "locationRu": "Краснодарский край",
-      "region": "Краснодарский край",
-      "lat": 45.5,
-      "lon": 39.5,
-      "geocodeSource": "gazetteer",
-      "geocodePrecision": "point",
-      "matchedName": "Krasnodar Krai",
-      "threatType": "drone",
-      "count": null,
-      "heading": null,
-      "destination": null,
-      "destinationLat": null,
-      "destinationLon": null,
-      "bearing": null,
-      "status": "all_clear",
-      "confidence": 0.55,
-      "postId": 310446,
-      "postLink": "https://t.me/lpr1_treugolnik/310446",
-      "postText": "Краснодарский край\nОтбой опасности по БПЛА",
-      "postDate": "2026-11-30T03:33:38+00:00",
-      "summary": "Drone activity (all_clear) at Краснодарский край",
-      "timestamp": "2026-11-30T03:33:38+00:00",
-      "channel": "lpr1_treugolnik"
-    }
-  ],
+  "sightings": [],
   "lastPostId": {
-    "radarrussiia": 103946,
-    "kpszsu": 100646,
-    "lpr1_treugolnik": 310446,
-    "locatorru": 97118
+    "radarrussiia": 103954,
+    "kpszsu": 100749,
+    "lpr1_treugolnik": 310569,
+    "locatorru": 97129
   },
-  "updatedAt": "2026-11-30T03:50:22.065Z"
+  "updatedAt": "2026-11-30T14:43:27.346Z"
 }
