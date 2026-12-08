@@ -1,1 +1,1 @@
-{"tracks":[{"id":"trk-1","threatClass":"drone","points":[{"lat":45.6461,"lon":33.4024,"time":"2026-12-07T15:43:56+00:00","location":"Раздольненский район","status":"unknown","count":null},{"lat":45.515,"lon":33.0139,"time":"2026-12-07T15:43:56+00:00","location":"Черноморский район","status":"unknown","count":null}],"firstSeen":"2026-12-07T15:43:56+00:00","lastSeen":"2026-12-07T15:43:56+00:00","ended":false,"distanceKm":34}],"updatedAt":"2026-12-07T16:22:15.017Z"}
+{"tracks":[],"updatedAt":"2026-12-08T05:18:10.768Z"}
