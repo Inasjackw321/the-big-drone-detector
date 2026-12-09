@@ -1,1 +1,1 @@
-{"tracks":[{"id":"trk-1","threatClass":"drone","points":[{"lat":53.6303,"lon":55.9311,"time":"2026-12-09T01:51:18+00:00","location":"Стерлитамак","status":"unknown","count":null},{"lat":53.3617,"lon":55.9244,"time":"2026-12-09T01:51:18+00:00","location":"Салават","status":"unknown","count":null}],"firstSeen":"2026-12-09T01:51:18+00:00","lastSeen":"2026-12-09T01:51:18+00:00","ended":false,"distanceKm":30}],"updatedAt":"2026-12-09T02:26:14.431Z"}
+{"tracks":[],"updatedAt":"2026-12-09T15:22:27.198Z"}
