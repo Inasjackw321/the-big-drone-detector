@@ -1,1 +1,1 @@
-{"tracks":[],"updatedAt":"2026-12-19T10:45:13.185Z"}
+{"tracks":[{"id":"trk-1","threatClass":"drone","points":[{"lat":45.3,"lon":34.4,"time":"2026-12-19T14:39:14+00:00","location":"Крыма","status":"approaching","count":null},{"lat":44.5582,"lon":33.4064,"time":"2026-12-19T14:39:14+00:00","location":"Севастополя","status":"approaching","count":null}],"firstSeen":"2026-12-19T14:39:14+00:00","lastSeen":"2026-12-19T14:39:14+00:00","ended":false,"distanceKm":114}],"updatedAt":"2026-12-19T15:38:23.179Z"}
