@@ -1,1 +1,1 @@
-{"tracks":[],"updatedAt":"2026-12-25T15:39:04.637Z"}
+{"tracks":[{"id":"trk-1","threatClass":"drone","points":[{"lat":48.3682,"lon":35.0824,"time":"2026-12-25T20:07:13+00:00","location":"Авиаторское","status":"unknown","count":null},{"lat":48.468,"lon":35.0418,"time":"2026-12-25T20:10:06+00:00","location":"Днепропетровск","status":"unknown","count":null}],"firstSeen":"2026-12-25T20:07:13+00:00","lastSeen":"2026-12-25T20:10:06+00:00","ended":false,"distanceKm":11}],"updatedAt":"2026-12-25T20:54:34.699Z"}
