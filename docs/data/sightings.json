@@ -1,38 +1,10 @@
 {
-  "sightings": [
-    {
-      "id": "lpr1_treugolnik/327393:Брянская область",
-      "location": "Брянская область",
-      "locationRu": "Брянская область",
-      "region": "Брянская область",
-      "lat": 53,
-      "lon": 33.5,
-      "geocodeSource": "gazetteer",
-      "geocodePrecision": "point",
-      "matchedName": "Bryansk Oblast",
-      "threatType": "drone",
-      "count": null,
-      "heading": null,
-      "destination": null,
-      "destinationLat": null,
-      "destinationLon": null,
-      "bearing": null,
-      "status": "all_clear",
-      "confidence": 0.55,
-      "postId": 327393,
-      "postLink": "https://t.me/lpr1_treugolnik/327393",
-      "postText": "Брянская область\nОтбой опасности по БПЛА",
-      "postDate": "2026-12-30T21:34:40+00:00",
-      "summary": "Drone activity (all_clear) at Брянская область",
-      "timestamp": "2026-12-30T21:34:40+00:00",
-      "channel": "lpr1_treugolnik"
-    }
-  ],
+  "sightings": [],
   "lastPostId": {
-    "radarrussiia": 104968,
+    "radarrussiia": 104969,
     "kpszsu": 109106,
-    "lpr1_treugolnik": 327393,
+    "lpr1_treugolnik": 327395,
     "locatorru": 101007
   },
-  "updatedAt": "2026-12-30T22:32:29.389Z"
+  "updatedAt": "2026-12-31T03:01:15.787Z"
 }
