@@ -1,10 +1,65 @@
 {
-  "sightings": [],
+  "sightings": [
+    {
+      "id": "lpr1_treugolnik/327584:ДНР",
+      "location": "ДНР",
+      "locationRu": "ДНР",
+      "region": "",
+      "lat": 48.0162306,
+      "lon": 37.8094819,
+      "geocodeSource": "nominatim",
+      "geocodePrecision": "point",
+      "matchedName": "Сектор Міграційної служби Ворошилівського районного відділу Донецького МУ МВД",
+      "threatType": "drone",
+      "count": null,
+      "heading": null,
+      "destination": null,
+      "destinationLat": null,
+      "destinationLon": null,
+      "bearing": null,
+      "status": "alert",
+      "confidence": 0.55,
+      "postId": 327584,
+      "postLink": "https://t.me/lpr1_treugolnik/327584",
+      "postText": "Волноваха и близлежащие\nОсобое внимание трасса на Мариуполь\nТревога по БПЛА\nДНР",
+      "postDate": "2027-01-01T12:16:01+00:00",
+      "summary": "Drone activity (alert) at Волноваха и близлежащие, ДНР",
+      "timestamp": "2027-01-01T12:16:01+00:00",
+      "channel": "lpr1_treugolnik"
+    },
+    {
+      "id": "lpr1_treugolnik/327587:Шебекино и близлежащие",
+      "location": "Шебекино и близлежащие",
+      "locationRu": "Шебекино и близлежащие",
+      "region": "Белгородская область",
+      "lat": 50.7,
+      "lon": 37.6,
+      "geocodeSource": "gazetteer-region",
+      "geocodePrecision": "region",
+      "matchedName": "Belgorod Oblast",
+      "threatType": "drone",
+      "count": null,
+      "heading": null,
+      "destination": null,
+      "destinationLat": null,
+      "destinationLon": null,
+      "bearing": null,
+      "status": "alert",
+      "confidence": 0.55,
+      "postId": 327587,
+      "postLink": "https://t.me/lpr1_treugolnik/327587",
+      "postText": "Шебекино и близлежащие\nТревога по БПЛА\nБелгородская область",
+      "postDate": "2027-01-01T12:33:30+00:00",
+      "summary": "Drone activity (alert) at Шебекино и близлежащие",
+      "timestamp": "2027-01-01T12:33:30+00:00",
+      "channel": "lpr1_treugolnik"
+    }
+  ],
   "lastPostId": {
     "radarrussiia": 104969,
     "kpszsu": 109109,
-    "lpr1_treugolnik": 327549,
-    "locatorru": 101022
+    "lpr1_treugolnik": 327587,
+    "locatorru": 101026
   },
-  "updatedAt": "2027-01-01T04:05:53.901Z"
+  "updatedAt": "2027-01-01T12:45:37.616Z"
 }
