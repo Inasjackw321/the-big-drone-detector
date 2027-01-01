@@ -1,1 +1,1 @@
-{"tracks":[],"updatedAt":"2027-01-01T12:45:37.617Z"}
+{"tracks":[{"id":"trk-2","threatClass":"drone","points":[{"lat":52.9288,"lon":33.4544,"time":"2027-01-01T20:23:58+00:00","location":"Почеп","status":"unknown","count":null},{"lat":52.441,"lon":32.7514,"time":"2027-01-01T20:25:20+00:00","location":"Новомлынка","status":"approaching","count":null}],"firstSeen":"2027-01-01T20:23:58+00:00","lastSeen":"2027-01-01T20:25:20+00:00","ended":false,"distanceKm":72}],"updatedAt":"2027-01-01T20:34:56.330Z"}
