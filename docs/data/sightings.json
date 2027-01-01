@@ -1,38 +1,10 @@
 {
-  "sightings": [
-    {
-      "id": "lpr1_treugolnik/327548:ЛНР",
-      "location": "ЛНР",
-      "locationRu": "ЛНР",
-      "region": "",
-      "lat": 48.5235152,
-      "lon": 39.2864367,
-      "geocodeSource": "nominatim",
-      "geocodePrecision": "point",
-      "matchedName": "СП ФАРМФАБРИКА ГУП \"ЛУГМЕДФАРМ\"",
-      "threatType": "drone",
-      "count": null,
-      "heading": null,
-      "destination": null,
-      "destinationLat": null,
-      "destinationLon": null,
-      "bearing": null,
-      "status": "alert",
-      "confidence": 0.55,
-      "postId": 327548,
-      "postLink": "https://t.me/lpr1_treugolnik/327548",
-      "postText": "Белолуцк и близлежащие\nОпасность по БПЛА на электротяге\nЛНР",
-      "postDate": "2026-12-31T23:01:34+00:00",
-      "summary": "Drone activity (alert) at Белолуцк и близлежащие, ЛНР",
-      "timestamp": "2026-12-31T23:01:34+00:00",
-      "channel": "lpr1_treugolnik"
-    }
-  ],
+  "sightings": [],
   "lastPostId": {
     "radarrussiia": 104969,
     "kpszsu": 109109,
     "lpr1_treugolnik": 327549,
     "locatorru": 101022
   },
-  "updatedAt": "2026-12-31T23:43:57.043Z"
+  "updatedAt": "2027-01-01T04:05:53.901Z"
 }
